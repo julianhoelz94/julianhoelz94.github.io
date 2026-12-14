@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julian Hölz · Mathematician &amp; Consultant</title>
+  <meta name="description" content="Julian Hölz, mathematician and consultant at d-fine. Publications, talks and work on dynamical systems, Koopman operators and data-driven prediction.">
+  <link rel="canonical" href="https://julianhoelz.de/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="lorenz.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="logo" href="#top" aria-label="Julian Hölz, home">JH</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#publications">Publications</a>
+      <a href="talks.html">Talks</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" hidden aria-label="Switch to dark mode">
+      <svg class="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 1 1 11 3a7.1 7.1 0 0 0 10 10Z"/></svg>
+      <svg class="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+    </button>
+    <button id="menu" hidden aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg  aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg></button>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Julian Hölz</h1>
+        <p class="bio">I’m a mathematician and consultant at <a href="https://www.d-fine.com/en/">d-fine</a>. I study how far ahead data-driven algorithms can predict the behavior of a dynamical system.</p>
+        <div class="links">
+          <a href="mailto:mail@julianhoelz.de">mail@julianhoelz.de</a>
+          <a href="https://github.com/julianhoelz94">GitHub</a>
+        </div>
+      </div>
+      <figure hidden>
+        <div class="plot">
+          <canvas id="orbit" tabindex="0" role="img" aria-label="Lorenz attractor. Drag or use arrow keys to rotate. Press Home to reset."></canvas>
+          <canvas id="marker" aria-hidden="true"></canvas>
+        </div>
+        <figcaption>
+          <button id="play" aria-label="Pause trajectory">
+            <svg class="pause" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v12m8-12v12" stroke-width="3.5"/></svg>
+            <svg class="resume" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7 5 11 7-11 7Z" fill="currentColor"/></svg>
+          </button>
+          Lorenz attractor
+          <span class="divider"></span>
+          <span id="hint">Drag to rotate</span>
+          <button hidden id="reset">Reset view</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="publications" aria-labelledby="pub-heading">
+      <div class="section-head">
+        <h2 id="pub-heading">Publications</h2>
+      </div>
+      <article class="publication">
+        <time datetime="2026">2026</time>
+        <div>
+          <h3><a href="https://doi.org/10.25926/BUW/0-1013">Characterization, long-term behavior, and approximation of Koopman operators</a></h3>
+          <p class="meta">Julian Hölz <span>·</span> <em>PhD dissertation, University of Wuppertal</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>How large must a model be to predict a system over a given time horizon? I use Koopman operators to relate this question to entropy. For extended Dynamic Mode Decomposition, I derive conditions under which the required dimension grows at least linearly or even exponentially.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://elekpub.bib.uni-wuppertal.de/ubwhs/download/pdf/8293069" aria-label="PDF of Characterization, long-term behavior, and approximation of Koopman operators">PDF</a>
+      </article>
+
+      <article class="publication">
+        <time datetime="2025">2025</time>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2504.20269">Entropy based lower dimension bounds for finite-time prediction of Dynamic Mode Decomposition algorithms</a></h3>
+          <p class="meta">Till Hauser, Julian Hölz <span>·</span> <em>arXiv</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>We ask how many observables a linear model needs to predict a nonlinear system for a prescribed number of steps. We obtain lower bounds from the entropy of a partition and, more generally, from the spectral properties of the Koopman operator.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://arxiv.org/pdf/2504.20269" aria-label="PDF of Entropy based lower dimension bounds for finite-time prediction of Dynamic Mode Decomposition algorithms">PDF</a>
+      </article>
+
+      <article class="publication">
+        <time datetime="2025">2025</time>
+        <div>
+          <h3><a href="https://doi.org/10.1007/s11856-025-2868-1">A note on the uniform ergodicity of dynamical systems</a></h3>
+          <p class="meta">Julian Hölz <span>·</span> <em>Israel Journal of Mathematics</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>When do time averages of a Koopman operator converge in operator norm? I show that this happens precisely for eventually periodic topological systems and for periodic measure-preserving systems.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://arxiv.org/pdf/2402.08482" aria-label="PDF of A note on the uniform ergodicity of dynamical systems">PDF</a>
+      </article>
+
+      <article class="publication">
+        <time datetime="2024">2024</time>
+        <div>
+          <h3><a href="https://doi.org/10.4064/sm240119-2-8">Ultra Feller operators from a functional-analytic perspective</a></h3>
+          <p class="meta">Alexander Dobrick, Julian Hölz, Markus Kunze <span>·</span> <em>Studia Mathematica</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>Composing two strong Feller operators can give a stronger form of continuity, the ultra Feller property. We show how to obtain this result without assuming positivity and extend it beyond Polish spaces.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://arxiv.org/pdf/2312.13266" aria-label="PDF of Ultra Feller operators from a functional-analytic perspective">PDF</a>
+      </article>
+
+      <article class="publication">
+        <time datetime="2024">2024</time>
+        <div>
+          <h3><a href="https://doi.org/10.1007/s00028-024-00972-9">Uniform convergence of solutions to stochastic hybrid models of gene regulatory networks</a></h3>
+          <p class="meta">Alexander Dobrick, Julian Hölz <span>·</span> <em>Journal of Evolution Equations</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>In a stochastic model of gene expression, protein counts are described by distributions. We show that solutions approach equilibrium uniformly over initial distributions, strengthening a result for individual starting states.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://arxiv.org/pdf/2305.07435" aria-label="PDF of Uniform convergence of solutions to stochastic hybrid models of gene regulatory networks">PDF</a>
+      </article>
+
+      <article class="publication">
+        <time datetime="2023">2023</time>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.laa.2023.06.014">Eventual cone invariance revisited</a></h3>
+          <p class="meta">Jochen Glück, Julian Hölz <span>·</span> <em>Linear Algebra and its Applications</em></p>
+          <details>
+            <summary>Summary</summary>
+            <p>For a matrix semigroup, the time after which a vector stays in a cone may depend on the vector. We study when one can choose a single time for the whole cone and how this relates to testing against individual positive functionals.</p>
+          </details>
+        </div>
+        <a class="pdf" href="https://arxiv.org/pdf/2303.07809" aria-label="PDF of Eventual cone invariance revisited">PDF</a>
+      </article>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-heading">
+      <div class="section-head"><h2 id="exp-heading">Experience</h2></div>
+      <article class="job">
+        <p class="date">May 2026 – Present</p>
+        <div><h3>Consultant</h3><p class="employer">d-fine GmbH</p></div>
+        <p>I support the team managing a large retailer’s IT transformation. Earlier at d-fine, I worked as a full-stack developer on a platform for environmental, social and governance data, building microservices in Kotlin and TypeScript.</p>
+      </article>
+      <article class="job">
+        <p class="date">Apr 2022 – Mar 2026</p>
+        <div><h3>Research Assistant &amp; Tutor</h3><p class="employer">University of Wuppertal</p></div>
+        <p>For my PhD in mathematics, I studied how large a model needs to be to make accurate predictions over longer time horizons. I also taught tutorials in analysis, functional analysis, operator theory and ordinary differential equations.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap" id="contact">
+    <a class="email" href="mailto:mail@julianhoelz.de">mail@julianhoelz.de</a>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
